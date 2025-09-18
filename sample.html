@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400..700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://platejs.org/tailwind.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.18/dist/katex.css"
+    integrity="sha384-9PvLvaiSKCPkFKB1ZsEoTjgnJn+O3KvEwtsz37/XrkYft3DTk2gHdYvd9oWgW3tV" crossorigin="anonymous">
+  <style>
+    :root {
+      --font-sans: 'Inter', 'Inter Fallback';
+      --font-mono: 'JetBrains Mono', 'JetBrains Mono Fallback';
+    }
+  </style>
+</head>
+
+<body>
+  <div
+    class="slate-editor group/editor relative w-full cursor-text overflow-x-hidden break-words whitespace-pre-wrap select-text rounded-md ring-offset-background focus-visible:outline-none placeholder:text-muted-foreground/80 **:data-slate-placeholder:top-[auto_!important] **:data-slate-placeholder:text-muted-foreground/80 **:data-slate-placeholder:opacity-100! [&_strong]:font-bold"
+    data-slate-editor="true" data-slate-node="value" style="padding:0 calc(50% - 350px)">
+    <h1 data-slate-node="element" data-block-id="EmtMdx8Fuq" data-slate-type="h1" data-slate-id="EmtMdx8Fuq"
+      class="slate-h1 relative mb-1 mt-[1.6em] pb-1 font-heading text-4xl font-bold" style="position:relative"><span
+        data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Page Break Demo Document -
+            Extended Content</span></span></span></h1>
+    <div data-slate-node="element" data-block-id="_9-uaNep5U" data-slate-type="p" data-slate-id="_9-uaNep5U"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">This is a comprehensive demonstration of the page break functionality. This
+            document contains extensive content to ensure it spans multiple pages and triggers automatic page
+            breaks.</span></span></span></div>
+    <h2 data-slate-node="element" data-block-id="npW50CIarb" data-slate-type="h2" data-slate-id="npW50CIarb"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Chapter 1: Introduction to Page Breaks</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="0n3H-DMTX6" data-slate-type="p" data-slate-id="0n3H-DMTX6"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Page breaks are essential for document formatting, especially when preparing
+            content for printing or PDF export. They ensure that content is properly distributed across multiple pages,
+            maintaining readability and professional appearance.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="KtxYKE2_m3" data-slate-type="p" data-slate-id="KtxYKE2_m3"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">In this document, we will explore various aspects of page break implementation,
+            including manual page breaks, automatic page breaks, and the visual indicators that help users understand
+            where content will be separated.</span></span></span></div>
+    <h3 data-slate-node="element" data-block-id="71ZF3AEEGy" data-slate-type="h3" data-slate-id="71ZF3AEEGy"
+      class="slate-h3 relative mb-1 mt-[1em] pb-px font-heading text-xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">1.1 Understanding A4 Paper Dimensions</span></span></span></h3>
+    <div data-slate-node="element" data-block-id="gayIahLqu9" data-slate-type="p" data-slate-id="gayIahLqu9"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">A4 paper has standard dimensions of 210mm × 297mm. When calculating content height
+            for page breaks, we must account for margins. Typically, documents use 20mm margins on top and bottom,
+            leaving approximately 257mm of usable content height.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="bPuPe7P93x" data-slate-type="p" data-slate-id="bPuPe7P93x"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break system calculates the cumulative height of all content elements and
+            compares this against the available space. When content would exceed the page height, a page break is
+            automatically inserted to ensure proper formatting.</span></span></span></div>
+    <h2 data-slate-node="element" data-block-id="X4xDjU3V9c" data-slate-type="h2" data-slate-id="X4xDjU3V9c"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Chapter 2: Manual Page Breaks</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="aV5mF8oUYC" data-slate-type="p" data-slate-id="aV5mF8oUYC"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Manual page breaks give users complete control over where content should be
+            separated. These are inserted by the user at specific locations and are indicated with blue visual dividers
+            in the editor.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="2Ow5Zminfl" data-slate-type="p" data-slate-id="2Ow5Zminfl"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">To insert a manual page break, users can either press Ctrl+Shift+P or click the
+            "Manual" button in the page break toolbar. This provides precise control over document layout and ensures
+            that important content sections are not split awkwardly across pages.</span></span></span></div>
+    <h3 data-slate-node="element" data-block-id="AXre7_9GKA" data-slate-type="h3" data-slate-id="AXre7_9GKA"
+      class="slate-h3 relative mb-1 mt-[1em] pb-px font-heading text-xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">2.1 Best Practices for Manual Page Breaks</span></span></span></h3>
+    <div data-slate-node="element" data-block-id="UOJk-7CRPf" data-slate-type="p" data-slate-id="UOJk-7CRPf"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">When inserting manual page breaks, consider the following best practices: Avoid
+            breaking in the middle of paragraphs, ensure that headings stay with their following content, and maintain
+            consistent spacing throughout the document.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="gjtxqUeBXi" data-slate-void="true" data-slate-type="hr"
+      data-slate-id="gjtxqUeBXi" class="slate-hr" style="position:relative">
+      <div class="cursor-text py-6" contenteditable="false">
+        <hr class="h-0.5 rounded-sm border-none bg-muted bg-clip-content" />
+      </div><span style="color:transparent;height:0;outline:none;position:absolute" data-slate-spacer="true"><span
+          data-slate-node="text"><span data-slate-leaf="true"><span
+              data-slate-string="true">﻿</span></span></span></span>
+    </div>
+    <div data-slate-node="element" data-block-id="PkPEyRfRWm" data-slate-type="table" data-slate-id="PkPEyRfRWm"
+      class="slate-table overflow-x-auto py-5" style="position:relative">
+      <div class="group/table relative w-fit">
+        <table class="mr-0 ml-px table h-px table-fixed border-collapse">
+          <tbody class="min-w-full">
+            <tr data-slate-node="element" data-block-id="6ZWWGLSnsA" data-slate-type="tr" data-slate-id="6ZWWGLSnsA"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="8wNt4PMKYH" data-slate-type="td" data-slate-id="8wNt4PMKYH"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border before:border-t before:border-t-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="bbw4dnU7z2" data-slate-type="p"
+                    data-slate-id="bbw4dnU7z2" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">12</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="ix3aYlfJQQ" data-slate-type="td" data-slate-id="ix3aYlfJQQ"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-t before:border-t-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="vP71Gs4llA" data-slate-type="p"
+                    data-slate-id="vP71Gs4llA" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="v6T7IFsl1t" data-slate-type="td" data-slate-id="v6T7IFsl1t"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-t before:border-t-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="jzocQxprk7" data-slate-type="p"
+                    data-slate-id="jzocQxprk7" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+            <tr data-slate-node="element" data-block-id="Lr3HXg_1wU" data-slate-type="tr" data-slate-id="Lr3HXg_1wU"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="cl_1QHTJEp" data-slate-type="td" data-slate-id="cl_1QHTJEp"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="0iQa_NXMqh" data-slate-type="p"
+                    data-slate-id="0iQa_NXMqh" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="Mpb27bYcfr" data-slate-type="td" data-slate-id="Mpb27bYcfr"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="PKdcpq11rq" data-slate-type="p"
+                    data-slate-id="PKdcpq11rq" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">12</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="vHcvPUlfg3" data-slate-type="td" data-slate-id="vHcvPUlfg3"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="Qt-oK-Ucke" data-slate-type="p"
+                    data-slate-id="Qt-oK-Ucke" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+            <tr data-slate-node="element" data-block-id="M3wjUbE6lH" data-slate-type="tr" data-slate-id="M3wjUbE6lH"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="OVz4_7jmRS" data-slate-type="td" data-slate-id="OVz4_7jmRS"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="f99UZFSZSI" data-slate-type="p"
+                    data-slate-id="f99UZFSZSI" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="Fg21keTOtY" data-slate-type="td" data-slate-id="Fg21keTOtY"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="WpIyxnBUYs" data-slate-type="p"
+                    data-slate-id="WpIyxnBUYs" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="THS1EX__dI" data-slate-type="td" data-slate-id="THS1EX__dI"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="V-6gyZM82x" data-slate-type="p"
+                    data-slate-id="V-6gyZM82x" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">12</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+            <tr data-slate-node="element" data-block-id="H4uKuMYBKV" data-slate-type="tr" data-slate-id="H4uKuMYBKV"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="D_Husr47g8" data-slate-type="td" data-slate-id="D_Husr47g8"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="aru9E5MWrI" data-slate-type="p"
+                    data-slate-id="aru9E5MWrI" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="RAf2HUwuBv" data-slate-type="td" data-slate-id="RAf2HUwuBv"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="PdMa1JWu83" data-slate-type="p"
+                    data-slate-id="PdMa1JWu83" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="zLQAOYlQu0" data-slate-type="td" data-slate-id="zLQAOYlQu0"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="bget0uLYlZ" data-slate-type="p"
+                    data-slate-id="bget0uLYlZ" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+            <tr data-slate-node="element" data-block-id="YhJ9PC8U1w" data-slate-type="tr" data-slate-id="YhJ9PC8U1w"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="Ld8zJxkR-I" data-slate-type="td" data-slate-id="Ld8zJxkR-I"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="EiqQ_RXWi-" data-slate-type="p"
+                    data-slate-id="EiqQ_RXWi-" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="mhSim_sYzM" data-slate-type="td" data-slate-id="mhSim_sYzM"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="_1ujHG5aL8" data-slate-type="p"
+                    data-slate-id="_1ujHG5aL8" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="E6Wn7dj8zs" data-slate-type="td" data-slate-id="E6Wn7dj8zs"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="ZSJqxOmmQl" data-slate-type="p"
+                    data-slate-id="ZSJqxOmmQl" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+            <tr data-slate-node="element" data-block-id="mdrnKWr6x6" data-slate-type="tr" data-slate-id="mdrnKWr6x6"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="0P57FJnOV0" data-slate-type="td" data-slate-id="0P57FJnOV0"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="mcbgDX7zLh" data-slate-type="p"
+                    data-slate-id="mcbgDX7zLh" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="qr1ONyBJuc" data-slate-type="td" data-slate-id="qr1ONyBJuc"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="6BPQrq-IVc" data-slate-type="p"
+                    data-slate-id="6BPQrq-IVc" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="otwwgJEOKe" data-slate-type="td" data-slate-id="otwwgJEOKe"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="VxVGa9aOIp" data-slate-type="p"
+                    data-slate-id="VxVGa9aOIp" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+            <tr data-slate-node="element" data-block-id="U_MXUv0Dqk" data-slate-type="tr" data-slate-id="U_MXUv0Dqk"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="ezgCIVGJ35" data-slate-type="td" data-slate-id="ezgCIVGJ35"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="id3E2_8To-" data-slate-type="p"
+                    data-slate-id="id3E2_8To-" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="K0on7a6Gmq" data-slate-type="td" data-slate-id="K0on7a6Gmq"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="v2z2qxWZ7-" data-slate-type="p"
+                    data-slate-id="v2z2qxWZ7-" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="mnzPAWk1gu" data-slate-type="td" data-slate-id="mnzPAWk1gu"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="vRmhzGrqGg" data-slate-type="p"
+                    data-slate-id="vRmhzGrqGg" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+            <tr data-slate-node="element" data-block-id="XvHP4G2N_H" data-slate-type="tr" data-slate-id="XvHP4G2N_H"
+              class="slate-tr h-full" style="position:relative">
+              <td data-slate-node="element" data-block-id="Olvrh8yPk_" data-slate-type="td" data-slate-id="Olvrh8yPk_"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border before:border-l before:border-l-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="_GzN6-gqXe" data-slate-type="p"
+                    data-slate-id="_GzN6-gqXe" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="as-gz_bdxn" data-slate-type="td" data-slate-id="as-gz_bdxn"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="gGFwXyfA88" data-slate-type="p"
+                    data-slate-id="gGFwXyfA88" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+              <td data-slate-node="element" data-block-id="hyu9xaeuRj" data-slate-type="td" data-slate-id="hyu9xaeuRj"
+                class="slate-td h-full overflow-visible border-none p-0 bg-background before:size-full before:absolute before:box-border before:content-[''] before:select-none before:border-b before:border-b-border before:border-r before:border-r-border"
+                colSpan="1" rowspan="1" style="position:relative;max-width:240px;min-width:120px">
+                <div class="relative z-20 box-border h-full px-4 py-2">
+                  <div data-slate-node="element" data-block-id="VphCPCSqaM" data-slate-type="p"
+                    data-slate-id="VphCPCSqaM" class="slate-p" style="position:relative"><span
+                      data-slate-node="text"><span data-slate-leaf="true"><span
+                          data-slate-string="true">﻿</span></span></span></div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div data-slate-node="element" data-block-id="fHYKBtsfya" data-slate-type="p" data-slate-id="fHYKBtsfya"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Manual page breaks are particularly useful for documents with specific formatting
+            requirements, such as reports, academic papers, or business documents where precise control over layout is
+            essential.</span></span></span></div>
+    <h2 data-slate-node="element" data-block-id="hsneUNXDzi" data-slate-type="h2" data-slate-id="hsneUNXDzi"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Chapter 3: Automatic Page Breaks</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="A7mvh_G33c" data-slate-type="p" data-slate-id="A7mvh_G33c"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Automatic page breaks are inserted by the system when content exceeds the available
+            page height. These are indicated with green visual dividers and are designed to ensure optimal content
+            distribution across pages.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="-dHAAEVwrA" data-slate-type="p" data-slate-id="-dHAAEVwrA"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The automatic page break system uses ResizeObserver and MutationObserver to monitor
+            content changes in real-time. When content is added, removed, or modified, the system recalculates page
+            breaks and adjusts them accordingly.</span></span></span></div>
+    <h3 data-slate-node="element" data-block-id="a9Tbbmnkhv" data-slate-type="h3" data-slate-id="a9Tbbmnkhv"
+      class="slate-h3 relative mb-1 mt-[1em] pb-px font-heading text-xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">3.1 Algorithm for Automatic Page Breaks</span></span></span></h3>
+    <div data-slate-node="element" data-block-id="B2UGUAK_Zt" data-slate-type="p" data-slate-id="B2UGUAK_Zt"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The automatic page break algorithm works by iterating through all content elements,
+            calculating their cumulative height, and identifying points where the total height would exceed the A4 page
+            limit. Page breaks are then inserted at these strategic locations.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="99QjRE5MlI" data-slate-type="p" data-slate-id="99QjRE5MlI"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The system is designed to be intelligent about where to place page breaks, avoiding
+            awkward splits and ensuring that related content stays together whenever possible.</span></span></span>
+    </div>
+    <h2 data-slate-node="element" data-block-id="bzUB4FSfAM" data-slate-type="h2" data-slate-id="bzUB4FSfAM"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Chapter 4: Visual Indicators and User Interface</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="7x7roa5iwO" data-slate-type="p" data-slate-id="7x7roa5iwO"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break system includes comprehensive visual indicators to help users
+            understand where content will be separated. Manual page breaks are shown with blue dividers, while automatic
+            page breaks use green dividers.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="HYQhLmSQ98" data-slate-type="p" data-slate-id="HYQhLmSQ98"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Each page break indicator includes a prominent badge showing the type of break,
+            page numbers, and clear visual separation. The design uses gradients, shadows, and modern styling to ensure
+            that page breaks are easily identifiable.</span></span></span></div>
+    <h3 data-slate-node="element" data-block-id="LIz3m8hmj2" data-slate-type="h3" data-slate-id="LIz3m8hmj2"
+      class="slate-h3 relative mb-1 mt-[1em] pb-px font-heading text-xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">4.1 Toolbar and Controls</span></span></span></h3>
+    <div data-slate-node="element" data-block-id="7YgwN6GG4g" data-slate-void="true" data-slate-type="hr"
+      data-slate-id="7YgwN6GG4g" class="slate-hr" style="position:relative">
+      <div class="cursor-text py-6" contenteditable="false">
+        <hr class="h-0.5 rounded-sm border-none bg-muted bg-clip-content" />
+      </div><span style="color:transparent;height:0;outline:none;position:absolute" data-slate-spacer="true"><span
+          data-slate-node="text"><span data-slate-leaf="true"><span
+              data-slate-string="true">﻿</span></span></span></span>
+    </div>
+    <div data-slate-node="element" data-block-id="53xXIJ4-PZ" data-slate-type="p" data-slate-id="53xXIJ4-PZ"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break toolbar provides several useful functions: Manual page break
+            insertion, automatic page break analysis, page break checking, removal of all page breaks, and content
+            statistics. These tools give users complete control over the page break system.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="4U831JowX-" data-slate-type="p" data-slate-id="4U831JowX-"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The toolbar also displays real-time information about the current page count and
+            estimated page count, helping users understand how their content will be distributed across
+            pages.</span></span></span></div>
+    <h2 data-slate-node="element" data-block-id="d83ztuuCQg" data-slate-type="h2" data-slate-id="d83ztuuCQg"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Chapter 5: Technical Implementation</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="_J0sz_3_0R" data-slate-type="p" data-slate-id="_J0sz_3_0R"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break system is built using Plate.js plugins and React components. It
+            integrates seamlessly with the existing editor functionality and provides both programmatic and user
+            interface access to page break features.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="2tMeXE6ONw" data-slate-type="p" data-slate-id="2tMeXE6ONw"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The implementation includes custom plugins for both manual and automatic page
+            breaks, React components for visual rendering, and utility functions for page break management and
+            statistics.</span></span></span></div>
+    <h3 data-slate-node="element" data-block-id="mqdTH1j-ix" data-slate-type="h3" data-slate-id="mqdTH1j-ix"
+      class="slate-h3 relative mb-1 mt-[1em] pb-px font-heading text-xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">5.1 Plugin Architecture</span></span></span></h3>
+    <div data-slate-node="element" data-block-id="47CwGkNOXJ" data-slate-type="p" data-slate-id="47CwGkNOXJ"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break system consists of two main plugins: PageBreakPlugin for manual page
+            breaks and AutoPageBreakPlugin for automatic page breaks. Both plugins are configured with appropriate
+            keyboard shortcuts and visual components.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="5oy1Ty9bue" data-slate-type="p" data-slate-id="5oy1Ty9bue"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The plugins use the Plate.js plugin system to integrate with the editor, providing
+            seamless functionality that works with all existing editor features including undo/redo, copy/paste, and
+            collaborative editing.</span></span></span></div>
+    <h2 data-slate-node="element" data-block-id="5sP49QuUJs" data-slate-type="h2" data-slate-id="5sP49QuUJs"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Chapter 6: Usage Examples and Scenarios</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="v7IMatdo5B" data-slate-type="p" data-slate-id="v7IMatdo5B"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Page breaks are useful in many different scenarios. Academic papers benefit from
+            automatic page breaks to ensure proper formatting, while business reports may require manual page breaks for
+            specific layout requirements.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="ehNv8U-My9" data-slate-type="p" data-slate-id="ehNv8U-My9"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The system is particularly valuable for documents that will be printed or exported
+            to PDF, as it ensures that content is properly distributed and that no important information is cut off at
+            page boundaries.</span></span></span></div>
+    <h3 data-slate-node="element" data-block-id="nWX4G65oFR" data-slate-type="h3" data-slate-id="nWX4G65oFR"
+      class="slate-h3 relative mb-1 mt-[1em] pb-px font-heading text-xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">6.1 Document Types and Use Cases</span></span></span></h3>
+    <div data-slate-node="element" data-block-id="nnyjfd5vkR" data-slate-type="p" data-slate-id="nnyjfd5vkR"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Different document types have different page break requirements. Legal documents
+            may need strict page break control, while creative writing might benefit from automatic page breaks that
+            adapt to content changes.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="vVrrO2y5Ll" data-slate-void="true" data-slate-type="hr"
+      data-slate-id="vVrrO2y5Ll" class="slate-hr" style="position:relative">
+      <div class="cursor-text py-6" contenteditable="false">
+        <hr class="h-0.5 rounded-sm border-none bg-muted bg-clip-content" />
+      </div><span style="color:transparent;height:0;outline:none;position:absolute" data-slate-spacer="true"><span
+          data-slate-node="text"><span data-slate-leaf="true"><span
+              data-slate-string="true">﻿</span></span></span></span>
+    </div>
+    <div data-slate-node="element" data-block-id="H_gcXv48M4" data-slate-type="p" data-slate-id="H_gcXv48M4"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The flexible page break system accommodates these various needs by providing both
+            manual and automatic options, along with comprehensive visual feedback and control
+            tools.</span></span></span></div>
+    <h2 data-slate-node="element" data-block-id="pTVwnnNoaB" data-slate-type="h2" data-slate-id="pTVwnnNoaB"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Chapter 7: Future Enhancements and Considerations</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="zFD1mogMFh" data-slate-type="p" data-slate-id="zFD1mogMFh"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break system is designed to be extensible and can be enhanced with
+            additional features such as custom page break styles, advanced layout options, and integration with other
+            document formatting tools.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="29bGe4VCVv" data-slate-type="p" data-slate-id="29bGe4VCVv"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Future versions may include support for different paper sizes, custom margin
+            configurations, and advanced page break algorithms that consider content semantics and reading
+            flow.</span></span></span></div>
+    <h3 data-slate-node="element" data-block-id="--kjPF3cdL" data-slate-type="h3" data-slate-id="--kjPF3cdL"
+      class="slate-h3 relative mb-1 mt-[1em] pb-px font-heading text-xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">7.1 Performance and Optimization</span></span></span></h3>
+    <div data-slate-node="element" data-block-id="dhR-w69_Re" data-slate-type="p" data-slate-id="dhR-w69_Re"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break system is optimized for performance, using debounced calculations
+            and efficient DOM monitoring to ensure that page break updates do not impact editor
+            responsiveness.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="gF-YGZykCa" data-slate-type="p" data-slate-id="gF-YGZykCa"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The system handles large documents efficiently and provides real-time feedback
+            without causing performance issues or interrupting the user experience.</span></span></span></div>
+    <h2 data-slate-node="element" data-block-id="g5Eqcu9iXA" data-slate-type="h2" data-slate-id="g5Eqcu9iXA"
+      class="slate-h2 relative mb-1 mt-[1.4em] pb-px font-heading text-2xl font-semibold tracking-tight"
+      style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">Conclusion</span></span></span></h2>
+    <div data-slate-node="element" data-block-id="13RVVOI-8l" data-slate-type="p" data-slate-id="13RVVOI-8l"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">The page break system provides a comprehensive solution for document formatting,
+            combining automatic intelligence with manual control to ensure optimal content distribution across
+            pages.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="DR6R-r4fqD" data-slate-type="p" data-slate-id="DR6R-r4fqD"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">With its intuitive visual indicators, flexible configuration options, and seamless
+            integration with the Plate.js editor, the page break system enhances the document creation experience and
+            ensures professional-quality output.</span></span></span></div>
+    <div data-slate-node="element" data-block-id="bFV2_OJ0H4" data-slate-type="p" data-slate-id="bFV2_OJ0H4"
+      class="slate-p" style="position:relative"><span data-slate-node="text"><span data-slate-leaf="true"><span
+            data-slate-string="true">This concludes our comprehensive overview of the page break functionality. The
+            system is ready for use and can be customized to meet specific document formatting
+            requirements.</span></span></span></div>
+  </div>
+</body>
+
+</html>
